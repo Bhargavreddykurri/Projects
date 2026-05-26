@@ -1,0 +1,48 @@
+.steps-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  list-style: none;
+  padding: 10px;
+  flex-wrap: wrap;
+}
+
+.step-item {
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+  width: 140px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.success-img {
+  width: 40px;
+  height: 40px;
+}
+
+.active-step {
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.inactive-step {
+  color: #64748b;
+}
+
+@media (max-width: 768px) {
+  .steps-list {
+    gap: 10px;
+  }
+
+  .step-item {
+    width: 100px;
+    padding: 8px;
+  }
+
+  .success-img {
+    width: 30px;
+    height: 30px;
+  }
+}
